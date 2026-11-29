@@ -13,6 +13,7 @@ const groups: Record<string, string[]> = {
   Layout: ["Expand", "Collapse", "Layout Shift", "Shared Layout Transition"],
   Scroll: ["Scroll Reveal", "Parallax", "Scroll Progress", "Staggered Scroll Reveal"],
   "Page transitions": ["Fade Transition", "Slide Transition", "Scale Transition", "Directional Transition"],
+  Flip: ["Flip In X", "Flip In Y", "Flip Out X", "Flip Out Y", "Card Flip X", "Card Flip Y", "Full Flip"],
 }
 const icons: Record<string, string> = { Fade: "◌", Scale: "↗", Slide: "↕", Rotation: "⟳", "Bounce & Spring": "⌁", Blur: "◉", Text: "T", Hover: "✳", Loading: "◌", Layout: "▣", Scroll: "↓", "Page transitions": "⇢" }
 export const categories = Object.keys(groups)
