@@ -1,3 +1,3 @@
-import MotionLabApp from "@/components/motionlab-app"
+import MotionLabClientApp from "@/components/motionlab-client-app"
 
-export default function Home() { return <MotionLabApp /> }
+export default function Home() { return <MotionLabClientApp /> }
